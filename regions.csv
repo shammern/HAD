@@ -1,0 +1,11 @@
+tile,row_start,row_end,col_start,col_end,category,class,confidence,truncated,source,notes,date
+1,157,180,121,165,target,T1: tarp,high,0,prior,,2026-10-22
+14,140,142,262,268,target,T4: small mine,high,0,prior,,2026-11-28
+14,191,195,267,272,target,T5: small mine,high,0,prior,,2026-11-28
+14,216,219,257,262,target,T6: plastic,high,0,prior,,2026-11-28
+14,223,227,252,260,target,T7: plastic,high,0,prior,,2026-11-28
+14,233,236,287,292,target,T8: plastic,high,0,prior,,2026-11-28
+14,270,275,306,310,target,T9: plastic,high,0,prior,,2026-11-28
+14,396,405,426,439,target,T2: camouflage,high,0,prior,,2026-11-28
+14,411,416,329,336,target,T3: landmine,high,0,prior,,2026-11-28
+11,206,223,41,86,target, T1: tarp,high,0,prior,,2026-12-03
